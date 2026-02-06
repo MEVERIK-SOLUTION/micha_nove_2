@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vylepšená kalkulačka dlažby</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kalkulačka dlažby</h1>
+        <!-- Step 1: dimensions -->
+        <div class="step" id="step1">
+            <h2>Krok 1: Rozměry místnosti</h2>
+            <label>
+                Šířka (m):
+                <input type="number" id="roomWidth" min="0.1" step="0.1" placeholder="Např. 4" required>
+            </label>
+            <label>
+                Délka (m):
+                <input type="number" id="roomLength" min="0.1" step="0.1" placeholder="Např. 5" required>
+            </label>
+            <label>
+                Výška (m):
+                <input type="number" id="roomHeight" min="0.1" step="0.1" placeholder="Např. 2.7">
+            </label>
+            <button id="next1">Pokračovat</button>
+        </div>
+        <!-- Step 2: tile selection -->
+        <div class="step hidden" id="step2">
+            <h2>Krok 2: Výběr obkladu</h2>
+            <p>Vyberte dlažbu:</p>
+            <select id="tileSelect">
+                <option value="" disabled selected>Vyberte dlažbu...</option>
+            </select>
+            <div id="tileInfo" class="tile-info"></div>
+            <div class="buttons">
+                <button id="back2">Zpět</button>
+                <button id="next2">Pokračovat</button>
+            </div>
+        </div>
+        <!-- Step 3: services -->
+        <div class="step hidden" id="step3">
+            <h2>Krok 3: Doplňkové služby</h2>
+            <label>
+                <input type="checkbox" id="includeInstallation">
+                Zahrnout montáž (500 Kč/m²)
+            </label>
+            <div class="buttons">
+                <button id="back3">Zpět</button>
+                <button id="next3">Zobrazit shrnutí</button>
+            </div>
+        </div>
+        <!-- Step 4: summary -->
+        <div class="step hidden" id="step4">
+            <h2>Výsledek</h2>
+            <div id="summary"></div>
+            <div class="buttons">
+                <button id="back4">Zpět</button>
+                <button id="restart">Znovu</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

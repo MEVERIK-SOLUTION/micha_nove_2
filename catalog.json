@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Dlažba Porto 30x30",
+        "price": 499,
+        "formats": ["30x30 cm"],
+        "surface": ["lesklá"],
+        "areaPerTile": 0.09
+    },
+    {
+        "name": "Dlažba Rustic 60x60",
+        "price": 699,
+        "formats": ["60x60 cm"],
+        "surface": ["matná"],
+        "areaPerTile": 0.36
+    },
+    {
+        "name": "Dlažba Modern 45x45",
+        "price": 599,
+        "formats": ["45x45 cm"],
+        "surface": ["pololesklá"],
+        "areaPerTile": 0.2025
+    }
+]
